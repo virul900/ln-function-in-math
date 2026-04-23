@@ -1,2 +1,1 @@
-# ln-function-in-math
-how to remove ln
+ln represent natural logarithm in math it is used for inverse function as example ln(x) = 2-6x to finx ex you need to use the e which means the euler's number so to find x you need to apply it then the x will be x = e^(2-6x)
